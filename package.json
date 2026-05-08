@@ -1,7 +1,7 @@
 {
   "name": "@acvtech5b9/acv-agro-social-multi-language-locals",
   "version": "1.0.0",
-  "description": "Shared i18n locales for VMS projects",
+  "description": "Shared i18n locales for ACV AGRO SOCIAL multi language locals",
   "license": "UNLICENSED",
   "private": false,
   "files": ["locales"],
